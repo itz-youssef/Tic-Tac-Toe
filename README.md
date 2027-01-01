@@ -1,22 +1,31 @@
-# 🧠 Advanced Tic-Tac-Toe Variants in C++
+# Board Game Suite | Eight Tic-Tac-Toe Variants in C++
 
-This project is a C++ console-based application featuring a collection of 9 creative and challenging variations of the classic Tic-Tac-Toe game. Designed with a colorful menu system for easy navigation, each game variant offers a unique twist to enhance the gameplay experience.
+A modular console application that uses a reusable, templated board-game framework to implement eight different games and challenge modes.
 
-## 🎮 Game Variants Included:
-1. Pyramid Tic Tac Toe  
-2. Four in a Row  
-3. 5x5 Tic Tac Toe  
-4. Word Tic Tac Toe  
-5. Numerical Tic Tac Toe  
-6. Misère Tic Tac Toe (lose to win)  
-7. 4x4 Tic Tac Toe  
-8. Ultimate Tic Tac Toe  
-9. Exit  
+## What it implements
 
-## 📌 Features
-- Color-coded and clean console interface
-- Modular code for each game mode
-- Easy-to-understand menu system
-- Educational structure for beginners in C++
+- Pyramid, Connect Four, 5×5, Word, Numerical, Misère, 4×4 and Ultimate Tic-Tac-Toe.
+- Separate board, player and random-player implementations for each game.
+- Generic Board, Player, RandomPlayer and GameManager abstractions coordinate move validation and game state.
+- Menu-driven selection with human and random opponent options where implemented.
 
+## Source layout
 
+- [`main8games.cpp`](main8games.cpp) — Main menu and game dispatch.
+- [`BoardGame_Classes.h`](BoardGame_Classes.h) — Shared template interfaces and game loop.
+- [`UTTT.h`](UTTT.h) — Ultimate Tic-Tac-Toe.
+- [`WTTT.h`](WTTT.h) — Word-based game.
+- [`connect4.h`](connect4.h) — Four in a row.
+
+## Getting started
+
+Requires a C++17-compatible compiler. From the repository root:
+
+```bash
+g++ -std=c++17 "main8games.cpp" -o board-games
+./board-games
+```
+
+## Scope and limitations
+
+Educational C++ project. Word mode expects an external word-list file referenced by its header; it is not bundled. The included Windows executable is optional; prefer building from source.
